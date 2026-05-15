@@ -1,0 +1,17 @@
+{
+  "name": "glasslink-protocol",
+  "version": "1.0.0",
+  "description": "GlassLink G1 BLE Protocol Parser & Builder",
+  "main": "dist/protocol.js",
+  "types": "dist/protocol.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "ts-node protocol.test.ts",
+    "test:build": "tsc && node dist/protocol.test.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^20.0.0"
+  }
+}
